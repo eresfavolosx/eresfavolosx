@@ -21,13 +21,13 @@
 
 ```
 ┌──────────────────────────┬──────────────────────────┬──────────────────────────┬──────────────────────────┐
-│        $100K+            │          1B+             │          100+            │          $3M+            │
-│  Performance Ad Spend    │ Impressions Delivered    │ Custom Software Builds   │ Funding & Grants Raised  │
+│        $100K+/mo         │          1B+             │          100+            │          $3M+            │
+│     Monthly Ad Spend     │ Impressions Delivered    │ Custom Software Builds   │ Funding & Grants Raised  │
 │  Meta & Google Ads       │ Programmatic & Search    │ Startups & Enterprise    │ Non-Profit & Civic Tech  │
 └──────────────────────────┴──────────────────────────┴──────────────────────────┴──────────────────────────┘
 ```
 
-- **Paid Acquisition & Attribution:** Scaled and optimized six-figure monthly budgets across Google Ads (Search, PMax, YouTube) and Meta Ads Manager with advanced pixel attribution, offline conversion tracking, and multi-touch modeling.
+- **Paid Acquisition & Attribution:** Scaled and optimized six-figure monthly ($100K+/mo) paid media budgets across Google Ads (Search, PMax, YouTube) and Meta Ads Manager with advanced pixel attribution, offline conversion tracking, and multi-touch modeling.
 - **Conversion Rate Optimization (CRO):** Spearheaded multivariate A/B testing frameworks across high-volume digital media properties (Money.com, Red Ventures), lifting bottom-of-funnel conversion rates by up to 34%.
 - **Revenue Operations Analytics:** Architected full-funnel data pipelines connecting Google Tag Manager, GA4, BigQuery, and Looker Studio to track LTV/CAC, cohort retention, and margin contribution in real time.
 - **Startup Leadership & Civic Innovation:** Co-Founded Link Puerto Rico; trained at Stanford University’s Hasso Plattner Institute of Design (d.school) as a University Innovation Fellow; secured $3M+ in institutional grants and disaster relief technology initiatives.
@@ -38,15 +38,15 @@
 
 | Project | Live Platform | Architecture & Stack | Focus & Impact |
 | :--- | :--- | :--- | :--- |
-| **[JobHelper (NovuJobs)](https://github.com/eresfavolosx/JobHelper)** | [jobhelper.novu.works](https://jobhelper.novu.works) | `Next.js 16` `React 19` `Gemini / Claude / OpenAI` `Firebase` | AI Career Command Center & Pipeline Analytics (133 automated tests). Interactive multi-stage **Sankey conversion funnel**, Constitutional AI safety guardrails, 1-click Chrome MV3 clipper, drag-and-drop Kanban, and 5-daily-applications canvas celebration engine. |
+| **[JobHelper (NovuJobs)](https://github.com/eresfavolosx/JobHelper)** | [jobhelper.novu.works](https://jobhelper.novu.works) | `Next.js 16` `React 19` `Gemini / Claude / OpenAI` `Firebase` | AI Career Command Center & Pipeline Analytics (228+ automated tests). Interactive multi-stage **Sankey conversion funnel**, Constitutional AI safety guardrails, 1-click Chrome MV3 clipper, drag-and-drop Kanban, and 5-daily-applications canvas celebration engine. |
 | **[NovuWorks](https://github.com/eresfavolosx/novuworks)** | [novu.works](https://novu.works) | `Three.js r186` `Vite 8` `WebGL` `GLSL Shaders` `Tailwind` | Interactive executive portfolio & design atelier. Dynamic DPR-adapted particle engine, 60 FPS mobile WebKit rendering, responsive audio visualizers, and WCAG AA+ dark/light mode architecture. |
-| **[Viva Advertising](https://github.com/eresfavolosx/Viva-Advertising)** | [viva-advertising.com](https://www.viva-advertising.com) | `Next.js` `TypeScript` `Tailwind CSS` `Framer Motion` | High-converting agency web platform & CRO growth engine. Pre-serialized Schema.org JSON-LD, OWASP entity escaping, runtime `FormData` type safety, and bilingual `ES/EN` accessibility. |
-| **[FavoBot (Supra Bot)](https://github.com/eresfavolosx/FavoBot)** | [novu.works](https://novu.works) | `Python 3.10+` `Go 1.22+` `Next.js` `Gemini / OpenAI` `MCP` | Autonomous Python & Go LLM agent companion exploring 100-point rubric self-critique, deterministic safety guardrails, Telegram/Discord bridges, and a live Next.js Mission Control telemetry center. |
+| **[Viva Advertising](https://viva-advertising.com)** *(Private Repo)* | [viva-advertising.com](https://viva-advertising.com) | `Next.js` `TypeScript` `Tailwind CSS` `Framer Motion` | High-converting agency web platform & CRO growth engine. Pre-serialized Schema.org JSON-LD, OWASP entity escaping, runtime `FormData` type safety, and bilingual `ES/EN` accessibility. |
+| **[FavoBot (Supra Bot)](https://novu.works)** *(Private Repo)* | [novu.works](https://novu.works) | `Python 3.10+` `Go 1.22+` `Next.js` `Gemini / OpenAI` `MCP` | Autonomous Python & Go LLM agent companion exploring 100-point rubric self-critique, deterministic safety guardrails, Telegram/Discord bridges, and a live Next.js Mission Control telemetry center. |
 | **[NFC (Tocaito)](https://github.com/eresfavolosx/NFC)** | [nfc.novu.works](https://nfc.novu.works) | `Vite 7` `Capacitor 8` `Web NFC` `Firebase` `iOS Native` | Cross-platform physical touchpoint operations system. Programmatic NDEF tag writing, dynamic cloud redirects without rewriting chips, live tap telemetry simulator, and native iOS deployment. |
 | **[Picta](https://github.com/eresfavolosx/Picta)** | [picta.novu.works](https://picta.novu.works) | `WebRTC` `Canvas2D` `SVG ColorMatrix` `Web Speech API` | Real-time assistive camera for color vision deficiency. High-throughput Daltonization matrix processing, CVD simulation (Protanopia/Deuteranopia/Tritanopia), interactive reticle, and voice color feedback. |
 | **[BizPay](https://github.com/eresfavolosx/BizPay)** | [bizpay.novu.works](https://bizpay.novu.works) | `HTML5` `Bootstrap` `JavaScript` `ATH Móvil API` | Mobile-first B2B commercial payments & payroll portal tailored for Caribbean SMBs, featuring native ATH Móvil Business checkout integration and dual-mode employee payroll ledgers. |
 | **[Hackea Por Una Causa](https://github.com/eresfavolosx/hackeaporunacausa)** | [hackea.novu.works](https://hackea.novu.works) | `React` `Redux` `Express` `MongoDB` `Node.js` | Civic tech recruitment and calendarization portal pairing at-risk youth with industry mentors across Puerto Rico. Built for Puerto Rico's premier civic hackathon. |
-| **[TokenFund](https://github.com/eresfavolosx/TokenFund)** | [tokenfund-3e7e2.web.app](https://tokenfund-3e7e2.web.app) | `Solidity` `Firebase Hosting` `RTDB` `Bitcoin API` `HTML5` | Transparent community patronage & disaster recovery micro-crowdfunding platform deployed following Hurricane María, enabling borderless relief aid directly to local communities. |
+| **[TokenFund](https://github.com/eresfavolosx/TokenFund)** | [tokenfund-b4986.web.app](https://tokenfund-b4986.web.app) | `HTML5` `Material Design Lite` `jQuery` `BlockCypher / Blockchain.info API` `Firebase Hosting` | Transparent community patronage & disaster recovery crowdfunding prototype deployed following Hurricane María, featuring live BTC wallet telemetry and multi-currency conversion. |
 
 ---
 
@@ -76,7 +76,7 @@
       <h4>☁️ Backend, Cloud & AI</h4>
       <ul>
         <li><b>Cloud & BaaS:</b> Firebase (Auth, Firestore, Hosting, Cloud Functions), Google Cloud Platform</li>
-        <li><b>AI & LLMs:</b> Google Gemini 2.5/3.8, Anthropic Claude, OpenAI, Constitutional AI Guardrails, Multi-Agent Systems (MCP), Structured Outputs</li>
+        <li><b>AI & LLMs:</b> Google Gemini 2.5, Anthropic Claude, OpenAI, Constitutional AI Guardrails, Multi-Agent Systems (MCP), Structured Outputs</li>
         <li><b>Databases:</b> Cloud Firestore, PostgreSQL, MongoDB, Redis</li>
         <li><b>DevOps:</b> Git, GitHub Actions CI/CD, Docker, Vercel, Firebase CLI</li>
       </ul>
