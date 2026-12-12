@@ -1,7 +1,7 @@
 <div align="center">
 
 # Fabián Vélez Vicente
-### Growth Engineer & Revenue Operations Analytics Lead
+### Creative Technologist, AI Product Leader & Systems Architect
 **Performance Marketing Lead · Co-Founder · Stanford University Innovation Fellow**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-novu.works-0f172a?style=for-the-badge&logo=safari&logoColor=white)](https://novu.works)
@@ -11,7 +11,7 @@
 
 <br/>
 
-> Growth engineer and technical revenue architect bridging data analytics, performance advertising, and full-stack software development. 13+ years transforming conversion funnels, scaling multi-million-dollar paid acquisition engines, and building production-grade web applications.
+> I build software that connects marketing, analytics and product development. My 13+ years in growth and advertising include 8+ years in product strategy, decision science and full-stack systems.
 
 </div>
 
@@ -36,9 +36,12 @@
 
 ### 🚀 Featured Engineering & Growth Projects
 
+[![JobHelper CI](https://github.com/eresfavolosx/JobHelper/actions/workflows/ci.yml/badge.svg)](https://github.com/eresfavolosx/JobHelper/actions/workflows/ci.yml)
+[![Novu Works CI](https://github.com/eresfavolosx/novuworks/actions/workflows/ci.yml/badge.svg)](https://github.com/eresfavolosx/novuworks/actions/workflows/ci.yml)
+
 | Project | Live Platform | Architecture & Stack | Focus & Impact |
 | :--- | :--- | :--- | :--- |
-| **[JobHelper (NovuJobs)](https://github.com/eresfavolosx/JobHelper)** | [jobhelper.novu.works](https://jobhelper.novu.works) | `Next.js 16` `React 19` `Gemini / Claude / OpenAI` `Firebase` | AI Career Command Center & Pipeline Analytics (228+ automated tests). Interactive multi-stage **Sankey conversion funnel**, Constitutional AI safety guardrails, 1-click Chrome MV3 clipper, drag-and-drop Kanban, and 5-daily-applications canvas celebration engine. |
+| **[JobHelper (NovuJobs)](https://github.com/eresfavolosx/JobHelper)** | [jobhelper.novu.works](https://jobhelper.novu.works) | `Next.js 16` `React 19` `Gemini / Claude / OpenAI` `Firebase` | AI Career Command Center & Pipeline Analytics. Interactive multi-stage **Sankey conversion funnel**, Constitutional AI safety guardrails, 1-click Chrome MV3 clipper, drag-and-drop Kanban, and 5-daily-applications canvas celebration engine. |
 | **[NovuWorks](https://github.com/eresfavolosx/novuworks)** | [novu.works](https://novu.works) | `Three.js r186` `Vite 8` `WebGL` `GLSL Shaders` `Tailwind` | Interactive executive portfolio & design atelier. Dynamic DPR-adapted particle engine, 60 FPS mobile WebKit rendering, responsive audio visualizers, and WCAG AA+ dark/light mode architecture. |
 | **[Viva Advertising](https://viva-advertising.com)** *(Private Repo)* | [viva-advertising.com](https://viva-advertising.com) | `Next.js` `TypeScript` `Tailwind CSS` `Framer Motion` | High-converting agency web platform & CRO growth engine. Pre-serialized Schema.org JSON-LD, OWASP entity escaping, runtime `FormData` type safety, and bilingual `ES/EN` accessibility. |
 | **[FavoBot (Supra Bot)](https://novu.works)** *(Private Repo)* | [novu.works](https://novu.works) | `Python 3.10+` `Go 1.22+` `Next.js` `Gemini / OpenAI` `MCP` | Autonomous Python & Go LLM agent companion exploring 100-point rubric self-critique, deterministic safety guardrails, Telegram/Discord bridges, and a live Next.js Mission Control telemetry center. |
