@@ -19,13 +19,10 @@
 
 ### 📊 Executive Metrics & Career Highlights
 
-```
-┌──────────────────────────┬──────────────────────────┬──────────────────────────┬──────────────────────────┐
-│        $100K+/mo         │          1B+             │          100+            │          $3M+            │
-│     Monthly Ad Spend     │ Impressions Delivered    │ Custom Software Builds   │ Funding & Grants Raised  │
-│  Meta & Google Ads       │ Programmatic & Search    │ Startups & Enterprise    │ Non-Profit & Civic Tech  │
-└──────────────────────────┴──────────────────────────┴──────────────────────────┴──────────────────────────┘
-```
+- **$100K+ per month** in Meta and Google ad spend
+- **1B+ impressions** across programmatic and search
+- **100+ software builds** for startups and enterprises
+- **$3M+ in funding and grants** for nonprofit and civic technology projects
 
 - **Paid Acquisition & Attribution:** Scaled and optimized six-figure monthly ($100K+/mo) paid media budgets across Google Ads (Search, PMax, YouTube) and Meta Ads Manager with advanced pixel attribution, offline conversion tracking, and multi-touch modeling.
 - **Conversion Rate Optimization (CRO):** Spearheaded multivariate A/B testing frameworks across high-volume digital media properties (Money.com, Red Ventures), lifting bottom-of-funnel conversion rates by up to 34%.
@@ -44,7 +41,7 @@
 | **[JobHelper (NovuJobs)](https://github.com/eresfavolosx/JobHelper)** | [jobhelper.novu.works](https://jobhelper.novu.works) | `Next.js 16` `React 19` `Gemini / Claude / OpenAI` `Firebase` | AI Career Command Center & Pipeline Analytics. Interactive multi-stage **Sankey conversion funnel**, Constitutional AI safety guardrails, 1-click Chrome MV3 clipper, drag-and-drop Kanban, and 5-daily-applications canvas celebration engine. |
 | **[NovuWorks](https://github.com/eresfavolosx/novuworks)** | [novu.works](https://novu.works) | `Three.js r186` `Vite 8` `WebGL` `GLSL Shaders` `Tailwind` | Interactive executive portfolio & design atelier. Dynamic DPR-adapted particle engine, 60 FPS mobile WebKit rendering, responsive audio visualizers, and WCAG AA+ dark/light mode architecture. |
 | **[Viva Advertising](https://viva-advertising.com)** *(Private Repo)* | [viva-advertising.com](https://viva-advertising.com) | `Next.js` `TypeScript` `Tailwind CSS` `Framer Motion` | High-converting agency web platform & CRO growth engine. Pre-serialized Schema.org JSON-LD, OWASP entity escaping, runtime `FormData` type safety, and bilingual `ES/EN` accessibility. |
-| **[FavoBot (Supra Bot)](https://novu.works)** *(Private Repo)* | [novu.works](https://novu.works) | `Python 3.10+` `Go 1.22+` `Next.js` `Gemini / OpenAI` `MCP` | Autonomous Python & Go LLM agent companion exploring 100-point rubric self-critique, deterministic safety guardrails, Telegram/Discord bridges, and a live Next.js Mission Control telemetry center. |
+| **[FavoBot (Supra Bot)](https://favo-agent-mission-control.web.app/)** *(Private Repo)* | [Mission Control demo](https://favo-agent-mission-control.web.app/) | `Python 3.10+` `Go 1.22+` `Next.js` `Gemini / OpenAI` `MCP` | Autonomous Python & Go LLM agent companion exploring 100-point rubric self-critique, deterministic safety guardrails, Telegram/Discord bridges, and a live Next.js Mission Control telemetry center. |
 | **[NFC (Tocaito)](https://github.com/eresfavolosx/NFC)** | [nfc.novu.works](https://nfc.novu.works) | `Vite 7` `Capacitor 8` `Web NFC` `Firebase` `iOS Native` | Cross-platform physical touchpoint operations system. Programmatic NDEF tag writing, dynamic cloud redirects without rewriting chips, live tap telemetry simulator, and native iOS deployment. |
 | **[Picta](https://github.com/eresfavolosx/Picta)** | [picta.novu.works](https://picta.novu.works) | `WebRTC` `Canvas2D` `SVG ColorMatrix` `Web Speech API` | Real-time assistive camera for color vision deficiency. High-throughput Daltonization matrix processing, CVD simulation (Protanopia/Deuteranopia/Tritanopia), interactive reticle, and voice color feedback. |
 | **[BizPay](https://github.com/eresfavolosx/BizPay)** | [bizpay.novu.works](https://bizpay.novu.works) | `HTML5` `Bootstrap` `JavaScript` `ATH Móvil API` | Mobile-first B2B commercial payments & payroll portal tailored for Caribbean SMBs, featuring native ATH Móvil Business checkout integration and dual-mode employee payroll ledgers. |
